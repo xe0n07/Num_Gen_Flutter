@@ -1,17 +1,31 @@
-# logicpro_flutterapp
+# Number Generator
 
-A new Flutter project.
+A small Flutter game I made while learning Flutter. Two random numbers show up on the screen and you tap the bigger one.
 
-## Getting Started
+## How it works
 
-This project is a starting point for a Flutter application.
+- Each button shows a random number from 1 to 100.
+- Tap the bigger one to get a point. Tap the smaller one and it counts as wrong.
+- If both numbers come out the same, the app makes a new one by itself.
+- The game runs for 10 rounds, and the Result box keeps track of your correct and incorrect answers.
+- After round 10: more than 5 correct is a win, exactly 5 is a tie, anything less is a loss.
+- The Reset button clears the scores and starts over.
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+You need Flutter installed.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```
+flutter pub get
+flutter run
+```
+
+The game code is in `lib/mainscreen.dart`. `lib/app.dart` sets `MainScreen()` as the app's home screen.
+
+## What I used
+
+Scaffold, Column, Row, Container, ElevatedButton and `setState`. Nothing fancy, just the basics I have learned so far.
+
+## Notes
+
+Made for my Flutter class at Softwarica College.
